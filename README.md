@@ -553,6 +553,10 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
 
+- **[vinted-mcp-server](https://github.com/jistudiodev/vinted-mcp-server)** 🐍 - Search Vinted resale listings across 18+ EU/UK/US/AU markets, buyer-protection pricing, seller wardrobes, and brand directories.
+- **[tokopedia-mcp-server](https://github.com/jistudiodev/tokopedia-mcp-server)** 🐍 - Query Tokopedia Indonesia product catalogs, Official Store listings, parsed sold counts, and privacy-masked reviews.
+- **[shopee-mcp-server](https://github.com/jistudiodev/shopee-mcp-server)** - Access Shopee product search, exact sold counts, and shop analytics across 8 SEA & LATAM markets.
+
 ## Clients
 
 - **[MBro](https://github.com/sitbon/magg/blob/main/docs/mbro.md)** - A powerful interactive terminal **M**CP **Bro**wser client with tab completion and automatic documentation that allows you to work with multiple MCP servers, manage tools, and create complex workflows using AI assistants.
